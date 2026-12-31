@@ -1,0 +1,36 @@
+<!doctype html><meta charset="utf-8"><title>Low Water: sound library</title>
+<!-- For whoever is working on the sound. Not linked from the game.
+     Open /art/sounds/audition.html on the same local server as the game. -->
+<style>
+:root{color-scheme:dark}body{font:15px/1.5 Georgia,serif;background:#0e1116;color:#d9d4c7;margin:2rem auto;max-width:72rem;padding:0 1rem}
+h1{font-size:1.5rem;font-weight:400;margin:0}h2{font-size:1rem;font-weight:400;border-bottom:1px solid #3a3f47;margin:2rem 0 .4rem;padding-bottom:.3rem;display:flex;gap:1rem;align-items:baseline}
+.row{display:grid;grid-template-columns:15rem 1fr 7rem 16rem;gap:1rem;padding:.25rem 0;border-bottom:1px solid #1d2128;align-items:baseline}
+button,input,select{font:13px ui-monospace,monospace;background:#1b2028;color:inherit;border:1px solid #3a3f47;padding:.2rem .55rem;margin-right:.3rem;cursor:pointer}button:hover,button:focus-visible{border-color:#e0a04a}
+.bar{position:sticky;top:0;background:#0e1116;padding:.8rem 0;display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center}small,.src{color:#8d8a80;font-size:.8rem}.ready{color:#8fb996}.placeholder,.needed{color:#e0a04a}.derived,.synth{color:#8fa8c4}
+</style>
+<h1>Low Water, sound library</h1><p id="sum"></p>
+<div class="bar"><input id="q" placeholder="find an event" aria-label="find an event"><select id="st" aria-label="status"><option value="">every status</option><option>ready<option>placeholder<option>needed<option>derived<option>synth</select>
+<label>distance <input id="d" type="range" min="0" max="60" value="0"> <span id="dv">0 m</span></label><label><input id="wall" type="checkbox"> behind a wall</label><button id="stop">stop loops</button></div>
+<div id="list"></div>
+<script type="module">
+import { Sfx } from '../../src/sfx.js';
+const ctx = new AudioContext(), out = ctx.createGain(), $ = (i) => document.getElementById(i); out.connect(ctx.destination);
+const audio = { ctx, sfxBus: out, _ok: () => ctx.state === 'running' }, sfx = new Sfx(audio), bank = await sfx.ready, src = bank.sources || {};
+sfx.occluded = () => $('wall').checked;
+const pos = () => (+$('d').value ? { x: 0, y: 0, z: -$('d').value } : undefined), held = new Map();
+const hear = async (id, i) => { await ctx.resume(); const e = bank.events[id]; if (e.loop) { held.has(id) ? held.delete(id) : held.set(id, pos()); return; }
+  if (i === undefined) { sfx.play(id, { pos: pos() }); return; } const buf = await sfx._clip(e.clips[i]).p; sfx._start(id, e, i, buf, { pos: pos() }, 0); };
+setInterval(() => { for (const id of held.keys()) sfx.loop(id, id, pos()); for (const [k, v] of [...sfx.loops]) if (ctx.currentTime - v.at > 0.15) sfx._end(k, v); }, 40);
+$('stop').onclick = () => held.clear(); $('d').oninput = () => { $('dv').textContent = $('d').value + ' m'; };
+function draw() {
+  const q = $('q').value.toLowerCase(), st = $('st').value, by = {}; $('list').textContent = '';
+  for (const [id, e] of Object.entries(bank.events)) if (id.includes(q) && (!st || e.status === st)) (by[e.cat] ||= []).push([id, e]);
+  for (const cat in by) { const h = document.createElement('h2'), g = document.createElement('input'); h.append(cat); g.type = 'range'; g.min = -30; g.max = 6; g.value = bank.buses[cat] ?? -6; g.title = 'level of this group'; g.oninput = () => sfx.setBus(cat, +g.value); h.append(g); $('list').append(h);
+    for (const [id, e] of by[cat]) { const r = document.createElement('div'), a = document.createElement('div'), b = document.createElement('div'), s = document.createElement('div'), w = document.createElement('div'); r.className = 'row'; s.className = e.status; w.className = 'src'; a.textContent = id;
+      if (e.clips.length) { const any = document.createElement('button'); any.textContent = e.loop ? 'start / stop' : 'as in the game'; any.onclick = () => hear(id); b.append(any); if (!e.loop) e.clips.forEach((c, i) => { const v = document.createElement('button'); v.textContent = i + 1; v.title = c; v.onclick = () => hear(id, i); b.append(v); }); } else b.textContent = 'no recording';
+      s.textContent = e.status; w.textContent = e.note || (e.src || []).join(', '); r.append(a, b, s, w); $('list').append(r); } }
+}
+const all = Object.values(bank.events), n = (x) => all.filter((e) => e.status === x).length;
+$('sum').textContent = `${all.length} events, ${all.reduce((t, e) => t + e.clips.length, 0)} clips: ${n('ready')} ready, ${n('derived')} made from other recordings, ${n('placeholder')} stand-ins, ${n('needed')} still needed, ${n('synth')} made by the game itself.`;
+$('q').oninput = $('st').onchange = draw; draw();
+</script>

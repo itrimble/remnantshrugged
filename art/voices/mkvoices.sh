@@ -1,0 +1,12 @@
+#!/bin/bash
+set -e
+mkdir -p /work/voices
+/src/speech.cpp/build-vk/speech voice /models/Drama-35B-A3B-v3-Q4_0_ROCMFP4.gguf /work/cast/mara_33.wav /work/voices/mara.voice.gguf --transcript 'Mara Solis, Calder Mutual. I'"'"'ll be on your line all night. Thirty years that machine ran Osmere, and eleven nights ago it stopped answering.'
+/src/speech.cpp/build-vk/speech voice /models/Drama-35B-A3B-v3-Q4_0_ROCMFP4.gguf /work/cast/nadia_22.wav /work/voices/nadia.voice.gguf --transcript 'Third night. Walked like the ground owed him money. On the fourth I pulled him out from under the ramp.'
+/src/speech.cpp/build-vk/speech voice /models/Drama-35B-A3B-v3-Q4_0_ROCMFP4.gguf /work/cast/kestrel_33.wav /work/voices/kestrel.voice.gguf --transcript 'It took us four nights to learn the bars. You'"'"'d send your relief a night early, wouldn'"'"'t you, if there was one. That'"'"'s not a wage. That'"'"'s a price.'
+/src/speech.cpp/build-vk/speech voice /models/Drama-35B-A3B-v3-Q4_0_ROCMFP4.gguf /work/cast/vance_22.wav /work/voices/vance.voice.gguf --transcript 'I sat in front of it. It isn'"'"'t the same as doing something. I'"'"'d noticed that. I could have done it any night this week.'
+/src/speech.cpp/build-vk/speech voice /models/Drama-35B-A3B-v3-Q4_0_ROCMFP4.gguf /work/cast/oake_33.wav /work/voices/oake.voice.gguf --transcript 'I told them a saint was resting. I'"'"'ve got forty-three. Every night. Their arms are real, though.'
+/src/speech.cpp/build-vk/speech voice /models/Drama-35B-A3B-v3-Q4_0_ROCMFP4.gguf /work/cast/osei_33.wav /work/voices/osei.voice.gguf --transcript 'One, Two and Four are ours. You see to Three. Sarge says you'"'"'re all right, and he doesn'"'"'t like anybody.'
+/src/speech.cpp/build-vk/speech voice /models/Drama-35B-A3B-v3-Q4_0_ROCMFP4.gguf /work/cast/renn_33.wav /work/voices/renn.voice.gguf --transcript 'Renn, third night. I went back through the orders in my eye. I took the tick for a tick. It'"'"'s a signature.'
+/src/speech.cpp/build-vk/speech voice /models/Drama-35B-A3B-v3-Q4_0_ROCMFP4.gguf /work/cast/desk_33.wav /work/voices/desk.voice.gguf --transcript 'This is the Solis desk. We'"'"'ve lost the signal and I see yours was beside it. We'"'"'ll take that up at renewal.'
+/src/speech.cpp/build-vk/speech voice /models/Drama-35B-A3B-v3-Q4_0_ROCMFP4.gguf /work/cast/tally_22.wav /work/voices/tally.voice.gguf --transcript 'This is the last entry. I could not refuse the first. I could not do the second. I could stop.'

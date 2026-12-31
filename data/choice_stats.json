@@ -1,0 +1,113 @@
+{
+  "v": 1,
+  "chapter": "low_water",
+  "source": "snapshot",
+  "updated": "2026-12-30",
+  "n": 4812,
+  "minSample": 200,
+  "choices": {
+    "ending": {
+      "adjust": 0.11,
+      "open": 0.24,
+      "arrears": 0.16,
+      "keep": 0.19,
+      "terms": 0.12,
+      "file": 0.09,
+      "walk": 0.09
+    },
+    "water": {
+      "dry": 0.34,
+      "knee": 0.29,
+      "flood": 0.37
+    },
+    "b2": {
+      "iso": 0.41,
+      "cut": 0.37,
+      "left": 0.22
+    },
+    "orders": {
+      "protest": 0.28,
+      "signed": 0.43,
+      "unaware": 0.29
+    },
+    "mara": {
+      "dead": 0.08,
+      "defied": 0.56,
+      "complied": 0.36
+    },
+    "nadia": {
+      "friend": 0.46,
+      "squeezed": 0.17,
+      "sold": 0.06,
+      "dead": 0.04,
+      "met": 0.14,
+      "unmet": 0.13
+    },
+    "kestrel": {
+      "truth": 0.33,
+      "bribed": 0.21,
+      "forced": 0.12,
+      "calder": 0.18,
+      "dead": 0.07,
+      "unmet": 0.09
+    },
+    "vance": {
+      "helped": 0.38,
+      "statement": 0.29,
+      "robbed": 0.14,
+      "dead": 0.05,
+      "unmet": 0.14
+    },
+    "oake": {
+      "sworn": 0.31,
+      "honest": 0.36,
+      "threat": 0.16,
+      "dead": 0.06,
+      "unmet": 0.11
+    },
+    "kit": {
+      "taken": 0.62,
+      "refused": 0.35,
+      "none": 0.03
+    },
+    "renn": {
+      "yes": 0.54,
+      "no": 0.46
+    },
+    "count": {
+      "told": 0.39,
+      "empty": 0.18,
+      "refused": 0.21,
+      "none": 0.22
+    },
+    "confessed": {
+      "yes": 0.42,
+      "no": 0.58
+    },
+    "crank": {
+      "used": 0.12,
+      "offered": 0.19,
+      "none": 0.69
+    },
+    "allied": {
+      "yes": 0.44,
+      "no": 0.56
+    },
+    "crew": {
+      "intact": 0.78,
+      "thin": 0.22
+    },
+    "casualties": {
+      "ghost": 0.14,
+      "nonlethal": 0.32,
+      "lethal": 0.54
+    }
+  },
+  "chapters": {
+    "high_water": {
+      "n": 0,
+      "minSample": 200,
+      "choices": {}
+    }
+  }
+}

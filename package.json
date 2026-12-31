@@ -1,0 +1,1 @@
+{"name":"remnant-shrugged","private":true,"type":"module","scripts":{"check":"bash ../harness/test.sh","perf":"node ../harness/perf.mjs ."}}

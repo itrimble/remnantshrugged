@@ -1,0 +1,84 @@
+# Sluice Guard for Remnant Shrugged: closed helmet, hard plates, work cloth.
+# Metres, Z up, faces +X, wearer's outer side +Y. Every part sits at its own
+# joint's origin and is named <joint>_<material>, so the game can hang it on
+# the joints it already animates.
+def ell(cx,rx,ry,f=0,n=5,p=0)=[(cx+rx*(1+f*sin(n*2*pi*k/24+p))*cos(2*pi*k/24),ry*(1+f*sin(n*2*pi*k/24+p))*sin(2*pi*k/24)) for k in range(24)]
+def sq(cx,rx,ry,e=.6)=[(cx+rx*(1 if cos(2*pi*(k+.5)/24)>=0 else -1)*pow(abs(cos(2*pi*(k+.5)/24)),e),ry*(1 if sin(2*pi*(k+.5)/24)>=0 else -1)*pow(abs(sin(2*pi*(k+.5)/24)),e)) for k in range(24)]
+def rb(a,b,c,w=.006,s=1)=box(a,b,c) | bevel(all,w,segs=s)
+def cloth(m)=m | smooth(50) | box_uv(scale=4) | mat("cloth",color=(.20,.22,.25),metallic=0,roughness=.94)
+def plate(m)=m | smooth(32) | box_uv(scale=4) | mat("plate",color=(.33,.37,.40),metallic=.6,roughness=.44)
+def dark(m)=m | smooth(35) | box_uv(scale=4) | mat("dark",color=(.075,.08,.09),metallic=.15,roughness=.62)
+def glow(m)=m | smooth(30) | mat("glow",color=(.88,.24,.57),emissive=(.88,.24,.57))
+
+# ---- torso: origin between the hips, neck at .56 ----
+torso_cloth = cloth(loft([(-.10,ell(-.005,.112,.150,.03,5,.3)),(-.04,ell(-.005,.116,.158,.03,5,.8)),(.03,ell(-.002,.108,.148,.02,6,1.4)),(.10,ell(0,.102,.140,.045,5,.2)),(.15,ell(0,.104,.143,.035,6,2.1)),(.22,ell(0,.108,.152,.03,5,1.1)),(.32,ell(.002,.114,.176)),(.41,ell(-.002,.108,.200)),(.46,ell(-.006,.094,.206)),(.50,ell(-.010,.078,.176)),(.528,ell(-.010,.068,.110)),(.55,ell(-.004,.064,.072)),(.60,ell(.004,.060,.062))]))
+_rig = loft([(.17,sq(.004,.122,.148,.72)),(.22,sq(.006,.134,.166,.72)),(.30,sq(.008,.146,.188,.72)),(.38,sq(.006,.144,.200,.72)),(.44,sq(0,.130,.190,.72)),(.490,sq(-.006,.106,.150,.72))])
+_front = _rig | intersect(box(.2,.325,.315),at=(.145,0,.335))
+_back = _rig | intersect(box(.2,.325,.315),at=(-.145,0,.335))
+_groove = box(.05,.30,.008)
+_chest = _front | cut(_groove,at=(.158,0,.262)) | cut(box(.03,.007,.18),at=(.158,0,.36))
+torso_plate = plate(merge([_chest, _back, rb(.022,.10,.075,.005) | move(.150,0,.222), rb(.03,.13,.20,.01) | move(-.160,0,.35)]))
+_pouch = rb(.045,.062,.085,.006) | add(rb(.050,.066,.026,.004),at=(.001,0,.034))
+_strap = [rb(.225,.030,.012,.003) | move(.0,.105*s,.487-.006) for s in [-1,1]]
+_belt = loft([(.045,sq(-.002,.124,.162,.8)),(.05,sq(-.002,.130,.168,.8)),(.092,sq(-.002,.130,.168,.8)),(.097,sq(-.002,.124,.162,.8))])
+_cell = cyl(.026,.17,segs=14) | bevel(all,.005)
+torso_dark = dark(merge([_belt, _pouch | move(.148,.085,.045), _pouch | move(.148,.015,.045), _pouch | move(.146,-.095,.045), _pouch | move(-.150,.07,.045), _cell | move(-.190,.045,.35), _cell | move(-.190,-.045,.35), rb(.04,.05,.10,.006) | move(.0,-.182,.02), torus(.066,.013,segs=24,rings=8) | scale(1,1.08,1) | move(0,0,.555), _strap[0], _strap[1], tube([(-.19,.045,.44),(-.16,.09,.50),(-.05,.105,.54),(.05,.085,.545)],r=.009)]))
+torso_glow = glow(rb(.006,.034,.010,.002) | move(.1635,0,.238))
+
+# ---- head: origin at the neck, crown about .29 ----
+_skull = loft([(.012,sq(.010,.074,.068,.8)),(.035,sq(.014,.098,.084,.78)),(.075,sq(.014,.113,.095,.78)),(.13,sq(.006,.119,.101,.85)),(.175,ell(.0,.121,.103)),(.212,ell(-.004,.115,.099)),(.240,ell(-.008,.099,.086)),(.260,ell(-.010,.072,.064)),(.273,ell(-.012,.034,.030))])
+_brow = _skull | scale(1.045,1.05,1.0) | intersect(box(.4,.4,.13),at=(0,0,.245))
+_slot = box(.10,.26,.044)
+head_plate = plate(merge([_skull | cut(_slot,at=(.115,0,.150)), _brow, rb(.10,.030,.016,.005) | move(.075,0,.228) | rot(0,0,0)]))
+_vis = _skull | scale(.965,.955,1) | intersect(box(.09,.25,.05),at=(.112,0,.150))
+_can = cyl(.027,.045,segs=16,axis=x) | bevel(all,.005) | cut(cyl(.016,.02,segs=16,axis=x),at=(.022,0,0))
+head_dark = dark(merge([_vis, _can | rot(0,22,28) | move(.106,.044,.066), _can | rot(0,22,-28) | move(.106,-.044,.066), rb(.05,.05,.05,.008) | move(.095,0,.075), cyl(.034,.022,segs=18,axis=y) | bevel(all,.005) | move(-.004,.105,.140), cyl(.034,.022,segs=18,axis=y) | bevel(all,.005) | move(-.004,-.105,.140), cyl(.004,.10,segs=8) | move(-.02,-.114,.215), cyl(.058,.07,segs=20) | move(0,0,.0)]))
+head_glow = glow(_skull | scale(.985,.975,1) | intersect(box(.09,.19,.011),at=(.112,0,.150)))
+
+# ---- upper arm: origin at the shoulder, elbow at -.30 ----
+arm_cloth = cloth(loft([(-.315,ell(0,.042,.041)),(-.29,ell(0,.049,.047,.03,4,.4)),(-.24,ell(0,.052,.049,.06,4,1.3)),(-.18,ell(0,.056,.052,.03,4,2.3)),(-.11,ell(0,.061,.056,.04,4,.4)),(-.04,ell(0,.066,.060,.02,4,1)),(.02,ell(0,.058,.052)),(.05,ell(0,.036,.032))]))
+_dome = sphere(.088,segs=20,rings=12) | scale(1.05,.82,1.12)
+_pad = _dome | cut(_dome | scale(.86,.84,.88)) | intersect(box(.3,.2,.13),at=(0,.055,.028))
+_lame = _dome | scale(.96,.95,1) | cut(_dome | scale(.84,.80,.9)) | intersect(box(.3,.2,.055),at=(0,.055,-.045))
+arm_plate = plate(merge([_pad | move(0,.004,-.012), _lame | move(0,.002,-.035)]))
+
+# ---- forearm and glove: origin at the elbow, grip at -.31 ----
+elbow_cloth = cloth(loft([(-.255,ell(0,.034,.031)),(-.23,ell(0,.040,.037,.05,4,.2)),(-.16,ell(0,.046,.042,.04,4,1.4)),(-.09,ell(0,.050,.046,.05,4,.3)),(-.03,ell(0,.050,.047,.03,4,1.6)),(.015,ell(0,.046,.044)),(.035,ell(0,.028,.026))]))
+_brace = loft([(-.225,sq(0,.045,.043,.8)),(-.21,sq(0,.049,.046,.8)),(-.09,sq(0,.057,.053,.8)),(-.075,sq(0,.053,.050,.8))]) | intersect(box(.2,.1,.2),at=(0,.045,-.15))
+elbow_plate = plate(merge([_brace, sphere(.047,segs=14,rings=8) | scale(.75,.8,1) | move(-.022,.006,.002)]))
+def fing(y,r=.0092)=tube([(-.018,y,-.292),(.012,y,-.300),(.030,y,-.312),(.030,y,-.330),(.012,y,-.338),(-.006,y,-.334)],r=r)
+_palm = rb(.052,.076,.080,.014,2) | move(-.016,0,-.292)
+_cuff = loft([(-.262,ell(0,.040,.038)),(-.256,ell(0,.044,.041)),(-.226,ell(0,.046,.043)),(-.220,ell(0,.042,.039))])
+elbow_dark = dark(merge([_palm,_cuff,fing(-.030),fing(-.010),fing(.010),fing(.029,.0085),tube([(-.012,-.034,-.270),(.012,-.044,-.282),(.032,-.034,-.296),(.040,-.012,-.300)],r=.0105),rb(.012,.058,.030,.004) | move(-.044,0,-.285)]))
+
+# ---- thigh: origin at the hip, knee at -.42 ----
+leg_cloth = cloth(loft([(-.44,ell(.0,.054,.052)),(-.40,ell(.002,.062,.058,.03,4,.4)),(-.34,ell(.003,.066,.062,.05,4,1.5)),(-.26,ell(.004,.073,.068,.03,4,2.6)),(-.16,ell(.004,.082,.076,.03,5,.5)),(-.06,ell(.0,.090,.082,.03,5,1.6)),(.0,ell(-.004,.090,.082)),(.05,ell(-.004,.070,.066))]))
+_thigh = loft([(-.29,sq(.004,.076,.072,.8)),(-.27,sq(.004,.084,.080,.8)),(-.13,sq(.004,.096,.090,.8)),(-.11,sq(.004,.090,.084,.8))]) | intersect(box(.13,.16,.3),at=(.062,.040,-.2))
+leg_plate = plate(_thigh)
+leg_dark = dark(loft([(-.215,ell(.004,.081,.076)),(-.211,ell(.004,.086,.081)),(-.189,ell(.004,.088,.083)),(-.185,ell(.004,.083,.078))]))
+
+# ---- shin and boot: origin at the knee, sole at -.50 ----
+knee_cloth = cloth(loft([(-.34,ell(-.004,.048,.046)),(-.28,ell(-.008,.058,.054,.04,5,.3)),(-.20,ell(-.012,.064,.058,.04,5,1.4)),(-.11,ell(-.010,.064,.057,.03,5,2.4)),(-.03,ell(.0,.060,.056,.03,5,.4)),(.02,ell(.0,.055,.053)),(.045,ell(.0,.034,.032))]))
+_greave = loft([(-.33,sq(-.002,.058,.054,.8)),(-.31,sq(-.003,.064,.059,.8)),(-.12,sq(-.006,.076,.068,.8)),(-.09,sq(-.004,.070,.063,.8))]) | intersect(box(.1,.16,.3),at=(.055,0,-.2)) | cut(box(.02,.006,.17),at=(.071,0,-.2))
+_kcap = sphere(.066,segs=18,rings=10) | scale(.72,.88,1.12) | intersect(box(.1,.2,.2),at=(.052,0,0)) | move(.026,0,-.004)
+knee_plate = plate(merge([_greave,_kcap]))
+_boot = loft([(-.476,sq(.036,.140,.050,.8)),(-.455,sq(.036,.139,.050,.8)),(-.432,sq(.026,.124,.047,.85)),(-.408,sq(.004,.090,.046,.9)),(-.385,ell(-.012,.066,.048)),(-.345,ell(-.010,.060,.051)),(-.300,ell(-.010,.066,.058)),(-.292,ell(-.010,.062,.054))])
+_sole = extrude2d(sq(.036,.146,.054,.75),-.500,-.474)
+_lace = [box(.012,.056,.009) | rot(0,-28,0) | move(.060-.012*i,0,-.415+.024*i) for i in range(4)]
+knee_dark = dark(merge([_boot, _sole | cut(box(.03,.2,.012),at=(-.012,0,-.497)), _lace[0],_lace[1],_lace[2],_lace[3], rb(.02,.075,.030,.005) | move(-.078,0,-.45)]))
+
+# ---- rifle: drawn along +X with up +Z, grip at the origin ----
+def inhand(m)=m
+_rec = extrude2d(fillet2d([(-.10,.022,.004),(-.10,.070,.006),(-.06,.088,.008),(.20,.088,.006),(.235,.074,.006),(.235,.030,.006),(.07,.026,.004),(.05,.018,.004)],segs=3),-.021,.021,plane="xz") | bevel(sharp,.0025)
+_hand = extrude2d(fillet2d([(.225,.034,.006),(.225,.082,.006),(.46,.078,.006),(.475,.060,.006),(.455,.038,.006)],segs=3),-.023,.023,plane="xz") | bevel(sharp,.003) | cut(box(.030,.10,.011),at=[(.27,0,.060),(.32,0,.060),(.37,0,.060),(.42,0,.060)])
+_stock = extrude2d(fillet2d([(-.095,.070,.004),(-.095,.034,.006),(-.20,.014,.01),(-.29,-.030,.008),(-.305,-.026,.006),(-.305,.072,.008),(-.28,.078,.008)],segs=3),-.016,.016,plane="xz") | bevel(sharp,.003) | cut(extrude2d(fillet2d([(-.13,.058,.006),(-.13,.040,.006),(-.25,.006,.008),(-.25,.058,.006)],segs=3),-.05,.05,plane="xz"))
+_barrel = cyl(.0095,.20,segs=14,axis=x) | move(.55,0,.060)
+_brake = cyl(.016,.062,segs=14,axis=x) | bevel(all,.003) | cut(box(.009,.05,.009),at=[(-.014,0,0),(.004,0,0)]) | move(.665,0,.060)
+_rail = [box(.009,.020,.007) | move(-.05+.019*i,0,.0905 if i<14 else .083) for i in range(24)]
+rifle_plate = plate(inhand(merge([_barrel,_brake,box(.05,.004,.018) | move(.10,-.0215,.066), cyl(.006,.03,segs=10,axis=y) | move(.03,-.030,.074)])))
+_grip = extrude2d(fillet2d([(-.018,.026,.003),(.022,.026,.003),(.004,-.070,.006),(-.040,-.066,.006)],segs=3),-.0145,.0145,plane="xz") | bevel(sharp,.004)
+_mag = extrude2d(fillet2d([(.085,.030,.002),(.145,.030,.002),(.168,-.095,.005),(.112,-.105,.005)],segs=3),-.0125,.0125,plane="xz") | bevel(sharp,.003) | cut(box(.004,.05,.09),at=[(.122,.034,-.035),(.122,-.034,-.035)])
+_guardw = tube([(.022,0,.020),(.030,0,-.016),(.060,0,-.018),(.078,0,.022)],r=.0035)
+_optic = rb(.105,.036,.040,.007) | cut(cyl(.013,.03,segs=16,axis=x),at=(.050,0,.002)) | add(box(.07,.022,.02),at=(0,0,-.022))
+rifle_dark = dark(inhand(merge([_rec,_hand,_stock,_grip,_mag,_guardw,_optic | move(.045,0,.124)] + _rail)))
+rifle_glow = glow(inhand(cyl(.0115,.003,segs=16,axis=x) | move(.0965,0,.126)))

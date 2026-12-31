@@ -1,0 +1,3300 @@
+{
+ "about": "Clips were chosen and cut by measurement and by picture (loudness, pitch, length, spectrum), not by a person listening. Change them in art/sounds/recipes.py.",
+ "buses": {
+  "steps": -9,
+  "weapons": -1,
+  "impacts": -4,
+  "doors": -4,
+  "props": -5,
+  "machines": -11,
+  "body": -3,
+  "stealth": -6,
+  "gear": -8,
+  "ui": -14
+ },
+ "doors": {
+  "default": "power",
+  "door_mudflat_gate": "gate",
+  "door_guardhouse": "manual",
+  "door_camp_upper": "manual"
+ },
+ "surfaces": {
+  "default": "concrete",
+  "step": {
+   "mud": "mud",
+   "water": "water",
+   "grate": "grate",
+   "steel": "plate",
+   "timber": "wood",
+   "concrete": "concrete"
+  },
+  "impact": {
+   "mud": "mud",
+   "water": "water",
+   "grate": "metal",
+   "steel": "metal",
+   "timber": "wood",
+   "concrete": "concrete",
+   "cloth": "cloth"
+  }
+ },
+ "sources": {
+  "sfx100": {
+   "title": "100 CC0 SFX",
+   "author": "rubberduck",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "sfx100b": {
+   "title": "100 CC0 SFX #2",
+   "author": "rubberduck",
+   "page": "https://opengameart.org/content/100-cc0-sfx-2",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "woodmetal": {
+   "title": "100 CC0 metal and wood SFX",
+   "author": "rubberduck",
+   "page": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "water": {
+   "title": "40 CC0 water / splash / slime SFX",
+   "author": "rubberduck",
+   "page": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "loops": {
+   "title": "30 CC0 SFX loops",
+   "author": "rubberduck",
+   "page": "https://opengameart.org/content/30-cc0-sfx-loops",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bang": {
+   "title": "25 CC0 bang / firework SFX",
+   "author": "rubberduck",
+   "page": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "rpg": {
+   "title": "50 RPG sound effects",
+   "author": "Kenney",
+   "page": "https://opengameart.org/content/50-rpg-sound-effects",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "ui": {
+   "title": "Interface Sounds",
+   "author": "Kenney",
+   "page": "https://opengameart.org/content/interface-sounds",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "scifi": {
+   "title": "Sci-Fi Sounds",
+   "author": "Kenney",
+   "page": "https://opengameart.org/content/sci-fi-sounds",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "magnum22": {
+   "title": "Gunshots (22 Magnum)",
+   "author": "kurt",
+   "page": "https://opengameart.org/content/gunshots",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "pistol22": {
+   "title": "Gunshots (22 Pistol)",
+   "author": "kurt",
+   "page": "https://opengameart.org/content/gunshots",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "grunts": {
+   "title": "grunts of male death and pain",
+   "author": "thebardofblasphemy",
+   "page": "https://opengameart.org/content/grunts-male-death-and-pain",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "own": {
+   "title": "Synthesised live in src/audio.js",
+   "author": "this project",
+   "page": null,
+   "licence": "original",
+   "checked": "2026-12-28"
+  },
+  "bsb/0165": {
+   "title": "Man Footsteps on the Wooden Floor",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s0165.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/0234": {
+   "title": "Iron bar falling #1",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s0234.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/0235": {
+   "title": "Iron bar falls #2",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s0235.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/0303": {
+   "title": "Grinding Metal Gate #1",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s0303.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/0304": {
+   "title": "Grinding metal gate #2",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s0304.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/0397": {
+   "title": "Shot of Winchester Magnum XTR",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s0397.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/0437": {
+   "title": "Shot Beretta M12 9mm",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s0437.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/0438": {
+   "title": "Shot in .357 Magnum 9mm",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s0438.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/0495": {
+   "title": "Steps in the Mud",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s0495.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/0514": {
+   "title": "Footsteps, Shoe on Concrete",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s0514.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/0709": {
+   "title": "Electric pump",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s0709.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/0952": {
+   "title": "Short welds",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s0952.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1092": {
+   "title": "Electric circuit breaker",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1092.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1318": {
+   "title": "Fast Steps on Concrete",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1318.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1355": {
+   "title": "Cartridge case 9 mm on concrete #1",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1355.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1356": {
+   "title": "Cartridge case 9 mm on concrete #2",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1356.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1357": {
+   "title": "Cartridge case 9 mm on concrete #3",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1357.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1358": {
+   "title": "Cartridge case 9 mm on concrete #4",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1358.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1359": {
+   "title": "Cartridge case 9 mm on concrete #5",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1359.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1539": {
+   "title": "Barn lock, unlocking",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1539.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1540": {
+   "title": "Barn lock, locking",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1540.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1586": {
+   "title": "Buzzer #4",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1586.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1771": {
+   "title": "Falling sheet steel bar #1",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1771.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1773": {
+   "title": "Falling sheet steel bar #3",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1773.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1776": {
+   "title": "Fall 2 sheet steel bars #1",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1776.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1795": {
+   "title": "Whoosh #3",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1795.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1798": {
+   "title": "Whoosh #10",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1798.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1799": {
+   "title": "Whoosh #6",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1799.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1800": {
+   "title": "Whoosh #7",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1800.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1801": {
+   "title": "Whoosh #8",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1801.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1845": {
+   "title": "Walk on Pontoon",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1845.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1984": {
+   "title": "Pistol, cocking #1",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1984.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1985": {
+   "title": "Pistol, cocking #2",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1985.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1986": {
+   "title": "Pistol, cocking #3",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1986.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1988": {
+   "title": "Gun, loading #1",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1988.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1989": {
+   "title": "Gun, loading #2",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1989.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1990": {
+   "title": "Gun, loading #3",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1990.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1991": {
+   "title": "Gun, loading #4",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1991.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1992": {
+   "title": "Pistol, cocking hammer #1",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1992.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1994": {
+   "title": "Pistol, disarming hammer #1",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1994.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/2358": {
+   "title": "Metal barrier: Closure #1",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s2358.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/2359": {
+   "title": "Metal Barrier: Closure #2",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s2359.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/2452": {
+   "title": "Body Fall #1",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s2452.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/2453": {
+   "title": "Body Fall #2",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s2453.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/2454": {
+   "title": "Body fall #3",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s2454.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/2455": {
+   "title": "Body fall #4",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s2455.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/2456": {
+   "title": "Body fall #5",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s2456.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/2459": {
+   "title": "Punch #4",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s2459.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/2460": {
+   "title": "Punch #5",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s2460.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/2461": {
+   "title": "Punch #6",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s2461.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/2463": {
+   "title": "Punch #8",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s2463.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/2464": {
+   "title": "Punch #9",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s2464.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/2465": {
+   "title": "Punch #10",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s2465.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/2842": {
+   "title": "Typewriter, Key",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s2842.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/2853": {
+   "title": "Rifle: Shot #1",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s2853.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/2854": {
+   "title": "Rifle: Shot #2",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s2854.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/3061": {
+   "title": "Industrial switch #1",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s3061.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/3062": {
+   "title": "Industrial switch #2",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s3062.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/3063": {
+   "title": "Industrial Switch #3",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s3063.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/3442": {
+   "title": "Electric strike #1",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s3442.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/3443": {
+   "title": "Electric strike #2",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s3443.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1530": {
+   "title": "Splash, small #2",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1530.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1532": {
+   "title": "Splash, small #4",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1532.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1533": {
+   "title": "Splash, small #5",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1533.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/1534": {
+   "title": "Splash, small #6",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s1534.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  },
+  "bsb/0270": {
+   "title": "Zipper #2",
+   "author": "Joseph SARDIN",
+   "page": "https://bigsoundbank.com/s0270.html",
+   "licence": "CC0 1.0",
+   "checked": "2026-12-28"
+  }
+ },
+ "events": {
+  "step.concrete.walk": {
+   "cat": "steps",
+   "gain": -3,
+   "range": [
+    2.2,
+    26
+   ],
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vary": 2,
+   "max": 6,
+   "clips": [
+    "steps/step_concrete_walk_1.flac",
+    "steps/step_concrete_walk_2.flac",
+    "steps/step_concrete_walk_3.flac",
+    "steps/step_concrete_walk_4.flac"
+   ],
+   "src": [
+    "bsb/0514",
+    "bsb/1318"
+   ],
+   "status": "ready"
+  },
+  "step.concrete.sprint": {
+   "cat": "steps",
+   "gain": 1,
+   "range": [
+    2.2,
+    26
+   ],
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vary": 2,
+   "max": 6,
+   "clips": [
+    "steps/step_concrete_sprint_1.flac",
+    "steps/step_concrete_sprint_2.flac",
+    "steps/step_concrete_sprint_3.flac",
+    "steps/step_concrete_sprint_4.flac",
+    "steps/step_concrete_sprint_5.flac",
+    "steps/step_concrete_sprint_6.flac"
+   ],
+   "src": [
+    "bsb/1318",
+    "bsb/2454"
+   ],
+   "status": "ready"
+  },
+  "step.mud.walk": {
+   "cat": "steps",
+   "gain": -3,
+   "range": [
+    2.2,
+    26
+   ],
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vary": 2,
+   "max": 6,
+   "clips": [
+    "steps/step_mud_walk_1.flac",
+    "steps/step_mud_walk_2.flac",
+    "steps/step_mud_walk_3.flac",
+    "steps/step_mud_walk_4.flac",
+    "steps/step_mud_walk_5.flac",
+    "steps/step_mud_walk_6.flac"
+   ],
+   "src": [
+    "bsb/0495",
+    "bsb/0514"
+   ],
+   "status": "ready"
+  },
+  "step.mud.sprint": {
+   "cat": "steps",
+   "gain": 1,
+   "range": [
+    2.2,
+    26
+   ],
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vary": 2,
+   "max": 6,
+   "clips": [
+    "steps/step_mud_sprint_1.flac",
+    "steps/step_mud_sprint_2.flac",
+    "steps/step_mud_sprint_3.flac",
+    "steps/step_mud_sprint_4.flac",
+    "steps/step_mud_sprint_5.flac",
+    "steps/step_mud_sprint_6.flac"
+   ],
+   "src": [
+    "bsb/0495",
+    "bsb/2454"
+   ],
+   "status": "ready"
+  },
+  "step.water.walk": {
+   "cat": "steps",
+   "gain": -2,
+   "range": [
+    2.2,
+    26
+   ],
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vary": 2,
+   "max": 6,
+   "clips": [
+    "steps/step_water_walk_1.flac",
+    "steps/step_water_walk_2.flac",
+    "steps/step_water_walk_3.flac",
+    "steps/step_water_walk_4.flac"
+   ],
+   "src": [
+    "bsb/1530",
+    "bsb/1532",
+    "bsb/1533",
+    "bsb/1534",
+    "water"
+   ],
+   "status": "ready"
+  },
+  "step.water.sprint": {
+   "cat": "steps",
+   "gain": 2,
+   "range": [
+    2.2,
+    26
+   ],
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vary": 2,
+   "max": 6,
+   "clips": [
+    "steps/step_water_sprint_1.flac",
+    "steps/step_water_sprint_2.flac",
+    "steps/step_water_sprint_3.flac",
+    "steps/step_water_sprint_4.flac"
+   ],
+   "src": [
+    "bsb/1530",
+    "bsb/1532",
+    "bsb/1533",
+    "bsb/1534",
+    "bsb/2454",
+    "water"
+   ],
+   "status": "ready"
+  },
+  "step.grate.walk": {
+   "cat": "steps",
+   "gain": -1,
+   "range": [
+    2.2,
+    26
+   ],
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vary": 2,
+   "max": 6,
+   "clips": [
+    "steps/step_grate_walk_1.flac",
+    "steps/step_grate_walk_2.flac",
+    "steps/step_grate_walk_3.flac",
+    "steps/step_grate_walk_4.flac",
+    "steps/step_grate_walk_5.flac"
+   ],
+   "src": [
+    "bsb/1845",
+    "sfx100b",
+    "woodmetal"
+   ],
+   "status": "ready"
+  },
+  "step.grate.sprint": {
+   "cat": "steps",
+   "gain": 2,
+   "range": [
+    2.2,
+    26
+   ],
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vary": 2,
+   "max": 6,
+   "clips": [
+    "steps/step_grate_sprint_1.flac",
+    "steps/step_grate_sprint_2.flac",
+    "steps/step_grate_sprint_3.flac",
+    "steps/step_grate_sprint_4.flac",
+    "steps/step_grate_sprint_5.flac"
+   ],
+   "src": [
+    "bsb/1845",
+    "bsb/2454",
+    "sfx100b",
+    "woodmetal"
+   ],
+   "status": "ready"
+  },
+  "step.plate.walk": {
+   "cat": "steps",
+   "gain": -5,
+   "range": [
+    2.2,
+    26
+   ],
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vary": 2,
+   "max": 6,
+   "clips": [
+    "steps/step_plate_walk_1.flac",
+    "steps/step_plate_walk_2.flac",
+    "steps/step_plate_walk_3.flac",
+    "steps/step_plate_walk_4.flac"
+   ],
+   "src": [
+    "bsb/0514",
+    "sfx100"
+   ],
+   "status": "ready"
+  },
+  "step.plate.sprint": {
+   "cat": "steps",
+   "gain": 1,
+   "range": [
+    2.2,
+    26
+   ],
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vary": 2,
+   "max": 6,
+   "clips": [
+    "steps/step_plate_sprint_1.flac",
+    "steps/step_plate_sprint_2.flac",
+    "steps/step_plate_sprint_3.flac",
+    "steps/step_plate_sprint_4.flac"
+   ],
+   "src": [
+    "bsb/1318",
+    "sfx100"
+   ],
+   "status": "ready"
+  },
+  "step.wood.walk": {
+   "cat": "steps",
+   "gain": -2,
+   "range": [
+    2.2,
+    26
+   ],
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vary": 2,
+   "max": 6,
+   "clips": [
+    "steps/step_wood_walk_1.flac",
+    "steps/step_wood_walk_2.flac",
+    "steps/step_wood_walk_3.flac",
+    "steps/step_wood_walk_4.flac",
+    "steps/step_wood_walk_5.flac"
+   ],
+   "src": [
+    "bsb/0165",
+    "sfx100b"
+   ],
+   "status": "ready"
+  },
+  "step.wood.sprint": {
+   "cat": "steps",
+   "gain": 1,
+   "range": [
+    2.2,
+    26
+   ],
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "vary": 2,
+   "max": 6,
+   "clips": [
+    "steps/step_wood_sprint_1.flac",
+    "steps/step_wood_sprint_2.flac",
+    "steps/step_wood_sprint_3.flac",
+    "steps/step_wood_sprint_4.flac",
+    "steps/step_wood_sprint_5.flac"
+   ],
+   "src": [
+    "bsb/0165",
+    "sfx100"
+   ],
+   "status": "ready"
+  },
+  "move.gear": {
+   "cat": "steps",
+   "gain": -11,
+   "pitch": [
+    0.9,
+    1.1
+   ],
+   "vary": 3,
+   "range": [
+    1.5,
+    12
+   ],
+   "max": 2,
+   "clips": [
+    "steps/move_gear_1.flac",
+    "steps/move_gear_2.flac",
+    "steps/move_gear_3.flac"
+   ],
+   "src": [
+    "rpg"
+   ],
+   "status": "ready"
+  },
+  "move.jump": {
+   "cat": "steps",
+   "gain": -4,
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "range": [
+    2,
+    18
+   ],
+   "max": 2,
+   "clips": [
+    "steps/move_jump_1.flac",
+    "steps/move_jump_2.flac"
+   ],
+   "src": [
+    "bsb/0514",
+    "rpg"
+   ],
+   "status": "ready"
+  },
+  "move.land": {
+   "cat": "steps",
+   "gain": -1,
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "range": [
+    3,
+    26
+   ],
+   "max": 2,
+   "clips": [
+    "steps/move_land_1.flac",
+    "steps/move_land_2.flac",
+    "steps/move_land_3.flac"
+   ],
+   "src": [
+    "bsb/2453",
+    "bsb/2454",
+    "bsb/2455",
+    "rpg"
+   ],
+   "status": "ready"
+  },
+  "move.land.hard": {
+   "cat": "steps",
+   "gain": 6,
+   "pitch": [
+    0.94,
+    1.02
+   ],
+   "range": [
+    4,
+    34
+   ],
+   "max": 2,
+   "clips": [
+    "steps/move_land_hard_1.flac",
+    "steps/move_land_hard_2.flac"
+   ],
+   "src": [
+    "bsb/2452",
+    "bsb/2454",
+    "bsb/2456",
+    "rpg"
+   ],
+   "status": "ready"
+  },
+  "rivet.fire": {
+   "cat": "weapons",
+   "gain": 3,
+   "range": [
+    7,
+    110
+   ],
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "vary": 1,
+   "max": 8,
+   "clips": [
+    "weapons/rivet_fire_1.flac",
+    "weapons/rivet_fire_2.flac",
+    "weapons/rivet_fire_3.flac",
+    "weapons/rivet_fire_4.flac"
+   ],
+   "src": [
+    "bsb/0438",
+    "bsb/2853",
+    "pistol22",
+    "sfx100b",
+    "woodmetal"
+   ],
+   "status": "ready"
+  },
+  "rivet.action": {
+   "cat": "weapons",
+   "gain": -8,
+   "pitch": [
+    0.96,
+    1.05
+   ],
+   "range": [
+    2,
+    14
+   ],
+   "max": 2,
+   "clips": [
+    "weapons/rivet_action_1.flac",
+    "weapons/rivet_action_2.flac",
+    "weapons/rivet_action_3.flac"
+   ],
+   "src": [
+    "bsb/1985",
+    "bsb/1986",
+    "bsb/1992",
+    "bsb/1994",
+    "sfx100"
+   ],
+   "status": "ready"
+  },
+  "rifle.line.fire": {
+   "cat": "weapons",
+   "gain": 1,
+   "range": [
+    7,
+    110
+   ],
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "vary": 1,
+   "max": 8,
+   "clips": [
+    "weapons/rifle_line_fire_1.flac",
+    "weapons/rifle_line_fire_2.flac",
+    "weapons/rifle_line_fire_3.flac"
+   ],
+   "src": [
+    "bsb/0437",
+    "bsb/2854",
+    "magnum22"
+   ],
+   "status": "ready"
+  },
+  "rifle.survey.fire": {
+   "cat": "weapons",
+   "gain": 2,
+   "range": [
+    7,
+    110
+   ],
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "vary": 1,
+   "max": 8,
+   "clips": [
+    "weapons/rifle_survey_fire_1.flac",
+    "weapons/rifle_survey_fire_2.flac",
+    "weapons/rifle_survey_fire_3.flac"
+   ],
+   "src": [
+    "bang",
+    "bsb/0397",
+    "bsb/2853"
+   ],
+   "status": "ready"
+  },
+  "rifle.bolt": {
+   "cat": "weapons",
+   "gain": -3,
+   "pitch": [
+    0.96,
+    1.03
+   ],
+   "range": [
+    2,
+    16
+   ],
+   "max": 1,
+   "clips": [
+    "weapons/rifle_bolt_1.flac",
+    "weapons/rifle_bolt_2.flac"
+   ],
+   "src": [
+    "bsb/1984",
+    "bsb/1986",
+    "bsb/1989",
+    "bsb/1991"
+   ],
+   "status": "ready"
+  },
+  "flare.fire": {
+   "cat": "weapons",
+   "gain": 0,
+   "range": [
+    7,
+    110
+   ],
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "vary": 1,
+   "max": 8,
+   "clips": [
+    "weapons/flare_fire_1.flac",
+    "weapons/flare_fire_2.flac"
+   ],
+   "src": [
+    "bang",
+    "sfx100b"
+   ],
+   "status": "ready"
+  },
+  "gun.dry": {
+   "cat": "weapons",
+   "gain": -2,
+   "pitch": [
+    0.97,
+    1.04
+   ],
+   "range": [
+    1.5,
+    10
+   ],
+   "max": 1,
+   "gap": 0.12,
+   "clips": [
+    "weapons/gun_dry_1.flac",
+    "weapons/gun_dry_2.flac"
+   ],
+   "src": [
+    "bsb/1992",
+    "bsb/1994"
+   ],
+   "status": "ready"
+  },
+  "gun.reload": {
+   "cat": "weapons",
+   "gain": 1,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "range": [
+    2,
+    14
+   ],
+   "max": 1,
+   "clips": [
+    "weapons/gun_reload_1.flac",
+    "weapons/gun_reload_2.flac"
+   ],
+   "src": [
+    "bsb/1984",
+    "bsb/1986",
+    "bsb/1988",
+    "bsb/1990"
+   ],
+   "status": "ready"
+  },
+  "gun.ready": {
+   "cat": "weapons",
+   "gain": -2,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "range": [
+    2,
+    14
+   ],
+   "max": 1,
+   "clips": [
+    "weapons/gun_ready_1.flac",
+    "weapons/gun_ready_2.flac"
+   ],
+   "src": [
+    "bsb/1985",
+    "bsb/1986",
+    "bsb/1989",
+    "bsb/1991"
+   ],
+   "status": "ready"
+  },
+  "gun.casing": {
+   "cat": "impacts",
+   "gain": -9,
+   "pitch": [
+    0.92,
+    1.08
+   ],
+   "vary": 3,
+   "range": [
+    1.2,
+    10
+   ],
+   "max": 4,
+   "clips": [
+    "impacts/gun_casing_1.flac",
+    "impacts/gun_casing_2.flac",
+    "impacts/gun_casing_3.flac",
+    "impacts/gun_casing_4.flac",
+    "impacts/gun_casing_5.flac"
+   ],
+   "src": [
+    "bsb/1355",
+    "bsb/1356",
+    "bsb/1357",
+    "bsb/1358",
+    "bsb/1359"
+   ],
+   "status": "ready"
+  },
+  "gun.casing.water": {
+   "cat": "impacts",
+   "gain": -8,
+   "pitch": [
+    1.1,
+    1.4
+   ],
+   "range": [
+    1.2,
+    8
+   ],
+   "max": 3,
+   "clips": [
+    "impacts/gun_casing_water_1.flac",
+    "impacts/gun_casing_water_2.flac"
+   ],
+   "src": [
+    "sfx100"
+   ],
+   "status": "ready"
+  },
+  "bullet.pass": {
+   "cat": "weapons",
+   "gain": -2,
+   "pitch": [
+    0.92,
+    1.1
+   ],
+   "range": [
+    2.5,
+    14
+   ],
+   "max": 3,
+   "status": "derived",
+   "note": "No free recording of a passing bullet was found: this is a whoosh recording sped up and bent down in pitch.",
+   "clips": [
+    "weapons/bullet_pass_1.flac",
+    "weapons/bullet_pass_2.flac",
+    "weapons/bullet_pass_3.flac",
+    "weapons/bullet_pass_4.flac"
+   ],
+   "src": [
+    "bang",
+    "bsb/1795",
+    "bsb/1798",
+    "bsb/1800",
+    "bsb/1801"
+   ]
+  },
+  "bullet.ricochet": {
+   "cat": "impacts",
+   "gain": -3,
+   "pitch": [
+    0.9,
+    1.15
+   ],
+   "range": [
+    4,
+    45
+   ],
+   "max": 3,
+   "status": "derived",
+   "note": "No free recording of a ricochet was found: these are falling metal bars bent down in pitch.",
+   "clips": [
+    "impacts/bullet_ricochet_1.flac",
+    "impacts/bullet_ricochet_2.flac",
+    "impacts/bullet_ricochet_3.flac",
+    "impacts/bullet_ricochet_4.flac"
+   ],
+   "src": [
+    "bsb/0234",
+    "bsb/0235",
+    "bsb/1771",
+    "bsb/1773",
+    "woodmetal"
+   ]
+  },
+  "impact.concrete": {
+   "cat": "impacts",
+   "gain": 2,
+   "range": [
+    4,
+    55
+   ],
+   "pitch": [
+    0.93,
+    1.08
+   ],
+   "vary": 2,
+   "max": 8,
+   "clips": [
+    "impacts/impact_concrete_1.flac",
+    "impacts/impact_concrete_2.flac",
+    "impacts/impact_concrete_3.flac",
+    "impacts/impact_concrete_4.flac"
+   ],
+   "src": [
+    "bsb/2454",
+    "sfx100",
+    "sfx100b"
+   ],
+   "status": "ready"
+  },
+  "impact.metal": {
+   "cat": "impacts",
+   "gain": 0,
+   "range": [
+    4,
+    55
+   ],
+   "pitch": [
+    0.93,
+    1.08
+   ],
+   "vary": 2,
+   "max": 8,
+   "clips": [
+    "impacts/impact_metal_1.flac",
+    "impacts/impact_metal_2.flac",
+    "impacts/impact_metal_3.flac",
+    "impacts/impact_metal_4.flac"
+   ],
+   "src": [
+    "sfx100",
+    "woodmetal"
+   ],
+   "status": "ready"
+  },
+  "impact.wood": {
+   "cat": "impacts",
+   "gain": 1,
+   "range": [
+    4,
+    55
+   ],
+   "pitch": [
+    0.93,
+    1.08
+   ],
+   "vary": 2,
+   "max": 8,
+   "clips": [
+    "impacts/impact_wood_1.flac",
+    "impacts/impact_wood_2.flac",
+    "impacts/impact_wood_3.flac",
+    "impacts/impact_wood_4.flac"
+   ],
+   "src": [
+    "woodmetal"
+   ],
+   "status": "ready"
+  },
+  "impact.mud": {
+   "cat": "impacts",
+   "gain": -4,
+   "range": [
+    4,
+    55
+   ],
+   "pitch": [
+    0.93,
+    1.08
+   ],
+   "vary": 2,
+   "max": 8,
+   "clips": [
+    "impacts/impact_mud_1.flac",
+    "impacts/impact_mud_2.flac",
+    "impacts/impact_mud_3.flac"
+   ],
+   "src": [
+    "bsb/2454",
+    "water"
+   ],
+   "status": "ready"
+  },
+  "impact.water": {
+   "cat": "impacts",
+   "gain": -1,
+   "range": [
+    4,
+    55
+   ],
+   "pitch": [
+    0.93,
+    1.08
+   ],
+   "vary": 2,
+   "max": 8,
+   "clips": [
+    "impacts/impact_water_1.flac",
+    "impacts/impact_water_2.flac",
+    "impacts/impact_water_3.flac"
+   ],
+   "src": [
+    "bsb/1530",
+    "bsb/1533",
+    "bsb/1534"
+   ],
+   "status": "ready"
+  },
+  "impact.cloth": {
+   "cat": "impacts",
+   "gain": -5,
+   "range": [
+    4,
+    55
+   ],
+   "pitch": [
+    0.93,
+    1.08
+   ],
+   "vary": 2,
+   "max": 8,
+   "clips": [
+    "impacts/impact_cloth_1.flac",
+    "impacts/impact_cloth_2.flac"
+   ],
+   "src": [
+    "rpg",
+    "sfx100"
+   ],
+   "status": "ready"
+  },
+  "bullet.flesh": {
+   "cat": "impacts",
+   "gain": 2,
+   "range": [
+    4,
+    55
+   ],
+   "pitch": [
+    0.93,
+    1.08
+   ],
+   "vary": 2,
+   "max": 8,
+   "clips": [
+    "impacts/bullet_flesh_1.flac",
+    "impacts/bullet_flesh_2.flac",
+    "impacts/bullet_flesh_3.flac"
+   ],
+   "src": [
+    "bsb/2454",
+    "bsb/2460",
+    "bsb/2463",
+    "bsb/2465",
+    "water"
+   ],
+   "status": "ready"
+  },
+  "pry.swing": {
+   "cat": "weapons",
+   "gain": -9,
+   "pitch": [
+    0.95,
+    1.06
+   ],
+   "range": [
+    2,
+    14
+   ],
+   "max": 2,
+   "clips": [
+    "weapons/pry_swing_1.flac",
+    "weapons/pry_swing_2.flac",
+    "weapons/pry_swing_3.flac"
+   ],
+   "src": [
+    "bsb/1795",
+    "bsb/1800",
+    "bsb/1801"
+   ],
+   "status": "ready"
+  },
+  "pry.contact": {
+   "cat": "impacts",
+   "gain": -1,
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "range": [
+    4,
+    40
+   ],
+   "max": 3,
+   "clips": [
+    "impacts/pry_contact_1.flac",
+    "impacts/pry_contact_2.flac",
+    "impacts/pry_contact_3.flac"
+   ],
+   "src": [
+    "bsb/0234",
+    "bsb/0235",
+    "sfx100",
+    "woodmetal"
+   ],
+   "status": "ready"
+  },
+  "pry.flesh": {
+   "cat": "impacts",
+   "gain": 1,
+   "pitch": [
+    0.93,
+    1.05
+   ],
+   "range": [
+    3,
+    26
+   ],
+   "max": 2,
+   "clips": [
+    "impacts/pry_flesh_1.flac",
+    "impacts/pry_flesh_2.flac",
+    "impacts/pry_flesh_3.flac"
+   ],
+   "src": [
+    "bsb/2454",
+    "bsb/2459",
+    "bsb/2460",
+    "bsb/2461",
+    "woodmetal"
+   ],
+   "status": "ready"
+  },
+  "baton.swing": {
+   "cat": "weapons",
+   "gain": -8,
+   "pitch": [
+    0.97,
+    1.05
+   ],
+   "range": [
+    2,
+    14
+   ],
+   "max": 2,
+   "clips": [
+    "weapons/baton_swing_1.flac",
+    "weapons/baton_swing_2.flac"
+   ],
+   "src": [
+    "bsb/0952",
+    "bsb/1798",
+    "bsb/1799"
+   ],
+   "status": "ready"
+  },
+  "baton.impact": {
+   "cat": "impacts",
+   "gain": 2,
+   "pitch": [
+    0.96,
+    1.05
+   ],
+   "range": [
+    3,
+    22
+   ],
+   "max": 2,
+   "clips": [
+    "impacts/baton_impact_1.flac",
+    "impacts/baton_impact_2.flac"
+   ],
+   "src": [
+    "bsb/2461",
+    "bsb/2464",
+    "sfx100b",
+    "woodmetal"
+   ],
+   "status": "ready"
+  },
+  "baton.discharge": {
+   "cat": "weapons",
+   "gain": 1,
+   "pitch": [
+    0.95,
+    1.08
+   ],
+   "range": [
+    3,
+    30
+   ],
+   "max": 2,
+   "clips": [
+    "weapons/baton_discharge_1.flac",
+    "weapons/baton_discharge_2.flac",
+    "weapons/baton_discharge_3.flac"
+   ],
+   "src": [
+    "bsb/0952",
+    "bsb/3443"
+   ],
+   "status": "ready"
+  },
+  "explosion": {
+   "cat": "weapons",
+   "gain": 4,
+   "pitch": [
+    0.95,
+    1.04
+   ],
+   "range": [
+    10,
+    140
+   ],
+   "max": 3,
+   "clips": [
+    "weapons/explosion_1.flac",
+    "weapons/explosion_2.flac"
+   ],
+   "src": [
+    "bang",
+    "scifi",
+    "sfx100b"
+   ],
+   "status": "ready"
+  },
+  "throw": {
+   "cat": "weapons",
+   "gain": -12,
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "range": [
+    2,
+    12
+   ],
+   "max": 1,
+   "clips": [
+    "weapons/throw_1.flac",
+    "weapons/throw_2.flac"
+   ],
+   "src": [
+    "bsb/1800",
+    "bsb/1801",
+    "rpg"
+   ],
+   "status": "ready"
+  },
+  "canister.smoke": {
+   "cat": "impacts",
+   "gain": -4,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "range": [
+    4,
+    40
+   ],
+   "max": 2,
+   "clips": [
+    "impacts/canister_smoke_1.flac"
+   ],
+   "src": [
+    "sfx100b",
+    "woodmetal"
+   ],
+   "status": "ready"
+  },
+  "canister.foam": {
+   "cat": "impacts",
+   "gain": -4,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "range": [
+    4,
+    40
+   ],
+   "max": 2,
+   "clips": [
+    "impacts/canister_foam_1.flac"
+   ],
+   "src": [
+    "sfx100b",
+    "water",
+    "woodmetal"
+   ],
+   "status": "ready"
+  },
+  "canister.jammer": {
+   "cat": "impacts",
+   "gain": -4,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "range": [
+    4,
+    40
+   ],
+   "max": 2,
+   "clips": [
+    "impacts/canister_jammer_1.flac"
+   ],
+   "src": [
+    "bsb/0952",
+    "scifi",
+    "woodmetal"
+   ],
+   "status": "ready"
+  },
+  "door.manual.handle": {
+   "cat": "doors",
+   "gain": -4,
+   "range": [
+    4,
+    45
+   ],
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "max": 3,
+   "clips": [
+    "doors/door_manual_handle_1.flac",
+    "doors/door_manual_handle_2.flac"
+   ],
+   "src": [
+    "bsb/1539",
+    "bsb/1540"
+   ],
+   "status": "ready"
+  },
+  "door.manual.slide": {
+   "cat": "doors",
+   "gain": -7,
+   "range": [
+    4,
+    45
+   ],
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "max": 3,
+   "clips": [
+    "doors/door_manual_slide_1.flac",
+    "doors/door_manual_slide_2.flac"
+   ],
+   "src": [
+    "bsb/0303",
+    "bsb/0304"
+   ],
+   "status": "ready"
+  },
+  "door.manual.latch": {
+   "cat": "doors",
+   "gain": 0,
+   "range": [
+    4,
+    45
+   ],
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "max": 3,
+   "clips": [
+    "doors/door_manual_latch_1.flac",
+    "doors/door_manual_latch_2.flac"
+   ],
+   "src": [
+    "rpg",
+    "sfx100",
+    "woodmetal"
+   ],
+   "status": "ready"
+  },
+  "door.power.start": {
+   "cat": "doors",
+   "gain": 2,
+   "range": [
+    4,
+    45
+   ],
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "max": 3,
+   "clips": [
+    "doors/door_power_start_1.flac",
+    "doors/door_power_start_2.flac"
+   ],
+   "src": [
+    "bsb/1092",
+    "sfx100",
+    "sfx100b"
+   ],
+   "status": "ready"
+  },
+  "door.power.motor": {
+   "cat": "doors",
+   "gain": -6,
+   "loop": true,
+   "range": [
+    4,
+    40
+   ],
+   "max": 3,
+   "clips": [
+    "doors/door_power_motor_1.flac"
+   ],
+   "src": [
+    "loops",
+    "sfx100",
+    "sfx100b"
+   ],
+   "status": "ready"
+  },
+  "door.power.stop": {
+   "cat": "doors",
+   "gain": -1,
+   "range": [
+    4,
+    45
+   ],
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "max": 3,
+   "clips": [
+    "doors/door_power_stop_1.flac",
+    "doors/door_power_stop_2.flac"
+   ],
+   "src": [
+    "bsb/1092",
+    "sfx100",
+    "sfx100b"
+   ],
+   "status": "ready"
+  },
+  "door.power.latch": {
+   "cat": "doors",
+   "gain": 1,
+   "range": [
+    4,
+    45
+   ],
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "max": 3,
+   "clips": [
+    "doors/door_power_latch_1.flac",
+    "doors/door_power_latch_2.flac"
+   ],
+   "src": [
+    "bsb/1540",
+    "bsb/3062",
+    "bsb/3063",
+    "sfx100",
+    "woodmetal"
+   ],
+   "status": "ready"
+  },
+  "door.gate.start": {
+   "cat": "doors",
+   "gain": 0,
+   "range": [
+    6,
+    60
+   ],
+   "pitch": [
+    0.97,
+    1.02
+   ],
+   "max": 2,
+   "clips": [
+    "doors/door_gate_start_1.flac"
+   ],
+   "src": [
+    "bsb/3061",
+    "loops"
+   ],
+   "status": "ready"
+  },
+  "door.gate.motor": {
+   "cat": "doors",
+   "gain": -3,
+   "loop": true,
+   "range": [
+    6,
+    60
+   ],
+   "max": 2,
+   "clips": [
+    "doors/door_gate_motor_1.flac"
+   ],
+   "src": [
+    "bsb/0303",
+    "loops",
+    "sfx100b"
+   ],
+   "status": "ready"
+  },
+  "door.gate.stop": {
+   "cat": "doors",
+   "gain": 2,
+   "range": [
+    7,
+    70
+   ],
+   "pitch": [
+    0.96,
+    1.02
+   ],
+   "max": 2,
+   "clips": [
+    "doors/door_gate_stop_1.flac"
+   ],
+   "src": [
+    "bsb/2358",
+    "scifi"
+   ],
+   "status": "ready"
+  },
+  "door.gate.latch": {
+   "cat": "doors",
+   "gain": 3,
+   "range": [
+    7,
+    70
+   ],
+   "pitch": [
+    0.96,
+    1.02
+   ],
+   "max": 2,
+   "clips": [
+    "doors/door_gate_latch_1.flac"
+   ],
+   "src": [
+    "bsb/1540",
+    "bsb/2359",
+    "scifi"
+   ],
+   "status": "ready"
+  },
+  "door.locked": {
+   "cat": "doors",
+   "gain": 0,
+   "gap": 0.25,
+   "range": [
+    4,
+    45
+   ],
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "max": 3,
+   "clips": [
+    "doors/door_locked_1.flac",
+    "doors/door_locked_2.flac"
+   ],
+   "src": [
+    "bsb/1539",
+    "bsb/1540",
+    "rpg",
+    "sfx100"
+   ],
+   "status": "ready"
+  },
+  "door.accepted": {
+   "cat": "doors",
+   "gain": -4,
+   "gap": 0.3,
+   "range": [
+    4,
+    45
+   ],
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "max": 3,
+   "clips": [
+    "doors/door_accepted_1.flac"
+   ],
+   "src": [
+    "bsb/1540",
+    "bsb/3442",
+    "ui"
+   ],
+   "status": "ready"
+  },
+  "door.denied": {
+   "cat": "doors",
+   "gain": -7,
+   "gap": 0.3,
+   "range": [
+    4,
+    45
+   ],
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "max": 3,
+   "clips": [
+    "doors/door_denied_1.flac"
+   ],
+   "src": [
+    "bsb/1586"
+   ],
+   "status": "ready"
+  },
+  "crate.lift": {
+   "cat": "props",
+   "gain": -1,
+   "pitch": [
+    0.9,
+    1.02
+   ],
+   "range": [
+    2.5,
+    20
+   ],
+   "max": 1,
+   "clips": [
+    "props/crate_lift_1.flac",
+    "props/crate_lift_2.flac"
+   ],
+   "src": [
+    "rpg",
+    "woodmetal"
+   ],
+   "status": "ready"
+  },
+  "crate.set": {
+   "cat": "props",
+   "gain": 0,
+   "pitch": [
+    0.86,
+    0.98
+   ],
+   "range": [
+    4,
+    30
+   ],
+   "max": 1,
+   "clips": [
+    "props/crate_set_1.flac",
+    "props/crate_set_2.flac"
+   ],
+   "src": [
+    "bsb/2454",
+    "woodmetal"
+   ],
+   "status": "ready"
+  },
+  "crate.impact": {
+   "cat": "props",
+   "gain": 4,
+   "pitch": [
+    0.92,
+    1.04
+   ],
+   "range": [
+    6,
+    60
+   ],
+   "max": 2,
+   "clips": [
+    "props/crate_impact_1.flac",
+    "props/crate_impact_2.flac",
+    "props/crate_impact_3.flac"
+   ],
+   "src": [
+    "bsb/2454",
+    "woodmetal"
+   ],
+   "status": "ready"
+  },
+  "crate.break": {
+   "cat": "props",
+   "status": "needed",
+   "note": "No crate can break in this version of the game, so nothing plays this. Two wood-breaking recordings are already in the library (woodmetal wood_breaking_01 and 02).",
+   "clips": [],
+   "src": []
+  },
+  "switch.small": {
+   "cat": "props",
+   "gain": -3,
+   "pitch": [
+    0.96,
+    1.05
+   ],
+   "range": [
+    2.5,
+    20
+   ],
+   "max": 2,
+   "clips": [
+    "props/switch_small_1.flac",
+    "props/switch_small_2.flac"
+   ],
+   "src": [
+    "bsb/1092"
+   ],
+   "status": "ready"
+  },
+  "breaker.off": {
+   "cat": "props",
+   "gain": 2,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "range": [
+    6,
+    60
+   ],
+   "max": 1,
+   "clips": [
+    "props/breaker_off_1.flac"
+   ],
+   "src": [
+    "bsb/0952",
+    "bsb/3061",
+    "loops"
+   ],
+   "status": "ready"
+  },
+  "breaker.on": {
+   "cat": "props",
+   "gain": 2,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "range": [
+    6,
+    60
+   ],
+   "max": 1,
+   "clips": [
+    "props/breaker_on_1.flac"
+   ],
+   "src": [
+    "bsb/0952",
+    "bsb/3062",
+    "loops"
+   ],
+   "status": "ready"
+  },
+  "hum.electric": {
+   "cat": "machines",
+   "gain": -1,
+   "loop": true,
+   "range": [
+    3,
+    24
+   ],
+   "max": 2,
+   "note": "The live water in the pump gallery. Stops when Breaker B-2 is pulled.",
+   "clips": [
+    "machines/hum_electric_1.flac"
+   ],
+   "src": [
+    "loops"
+   ],
+   "status": "ready"
+  },
+  "pump.run": {
+   "cat": "machines",
+   "gain": 2,
+   "loop": true,
+   "range": [
+    4,
+    36
+   ],
+   "max": 2,
+   "clips": [
+    "machines/pump_run_1.flac"
+   ],
+   "src": [
+    "bsb/0709",
+    "sfx100b"
+   ],
+   "status": "ready"
+  },
+  "pump.stop": {
+   "cat": "machines",
+   "gain": 2,
+   "range": [
+    4,
+    36
+   ],
+   "max": 2,
+   "clips": [
+    "machines/pump_stop_1.flac"
+   ],
+   "src": [
+    "bsb/0709",
+    "bsb/1092"
+   ],
+   "status": "ready"
+  },
+  "drone.run": {
+   "cat": "machines",
+   "gain": -2,
+   "loop": true,
+   "range": [
+    2.5,
+    22
+   ],
+   "max": 3,
+   "clips": [
+    "machines/drone_run_1.flac"
+   ],
+   "src": [
+    "loops"
+   ],
+   "status": "ready"
+  },
+  "turret.servo": {
+   "cat": "machines",
+   "gain": -3,
+   "loop": true,
+   "range": [
+    2.5,
+    18
+   ],
+   "max": 3,
+   "note": "While a turret is tracking you.",
+   "clips": [
+    "machines/turret_servo_1.flac"
+   ],
+   "src": [
+    "sfx100"
+   ],
+   "status": "ready"
+  },
+  "device.lock": {
+   "cat": "machines",
+   "gain": 1,
+   "pitch": [
+    1,
+    1
+   ],
+   "range": [
+    5,
+    30
+   ],
+   "max": 2,
+   "clips": [
+    "machines/device_lock_1.flac",
+    "machines/device_lock_2.flac"
+   ],
+   "src": [
+    "ui"
+   ],
+   "status": "ready"
+  },
+  "turret.fire": {
+   "cat": "weapons",
+   "gain": 0,
+   "range": [
+    7,
+    110
+   ],
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "vary": 1,
+   "max": 8,
+   "clips": [
+    "weapons/turret_fire_1.flac",
+    "weapons/turret_fire_2.flac",
+    "weapons/turret_fire_3.flac"
+   ],
+   "src": [
+    "bsb/2854",
+    "pistol22",
+    "woodmetal"
+   ],
+   "status": "ready"
+  },
+  "drone.fire": {
+   "cat": "weapons",
+   "gain": -3,
+   "range": [
+    7,
+    110
+   ],
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "vary": 1,
+   "max": 8,
+   "clips": [
+    "weapons/drone_fire_1.flac",
+    "weapons/drone_fire_2.flac"
+   ],
+   "src": [
+    "bsb/0952",
+    "sfx100",
+    "sfx100b"
+   ],
+   "status": "ready"
+  },
+  "device.down": {
+   "cat": "props",
+   "gain": -1,
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "range": [
+    5,
+    45
+   ],
+   "max": 2,
+   "clips": [
+    "props/device_down_1.flac"
+   ],
+   "src": [
+    "bsb/0952",
+    "bsb/1776",
+    "loops"
+   ],
+   "status": "ready"
+  },
+  "device.stun": {
+   "cat": "props",
+   "gain": 1,
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "range": [
+    4,
+    35
+   ],
+   "max": 2,
+   "clips": [
+    "props/device_stun_1.flac"
+   ],
+   "src": [
+    "bsb/0952",
+    "loops"
+   ],
+   "status": "ready"
+  },
+  "device.friendly": {
+   "cat": "props",
+   "gain": -7,
+   "range": [
+    4,
+    30
+   ],
+   "max": 1,
+   "clips": [
+    "props/device_friendly_1.flac"
+   ],
+   "src": [
+    "bsb/1092",
+    "ui"
+   ],
+   "status": "ready"
+  },
+  "device.disarm": {
+   "cat": "props",
+   "gain": -1,
+   "range": [
+    2.5,
+    20
+   ],
+   "max": 1,
+   "clips": [
+    "props/device_disarm_1.flac"
+   ],
+   "src": [
+    "bsb/1092",
+    "rpg"
+   ],
+   "status": "ready"
+  },
+  "alarm.tripwire": {
+   "cat": "machines",
+   "gain": 11,
+   "range": [
+    8,
+    80
+   ],
+   "max": 1,
+   "gap": 0.9,
+   "clips": [
+    "machines/alarm_tripwire_1.flac"
+   ],
+   "src": [
+    "loops"
+   ],
+   "status": "ready"
+  },
+  "alarm.camera": {
+   "cat": "machines",
+   "gain": 6,
+   "range": [
+    8,
+    80
+   ],
+   "max": 1,
+   "gap": 0.9,
+   "clips": [
+    "machines/alarm_camera_1.flac"
+   ],
+   "src": [
+    "loops"
+   ],
+   "status": "ready"
+  },
+  "alarm.drone": {
+   "cat": "machines",
+   "gain": 5,
+   "range": [
+    6,
+    60
+   ],
+   "max": 1,
+   "gap": 0.9,
+   "clips": [
+    "machines/alarm_drone_1.flac"
+   ],
+   "src": [
+    "loops"
+   ],
+   "status": "ready"
+  },
+  "terminal.open": {
+   "cat": "props",
+   "gain": -6,
+   "world": false,
+   "max": 1,
+   "clips": [
+    "props/terminal_open_1.flac"
+   ],
+   "src": [
+    "bsb/1092",
+    "scifi"
+   ],
+   "status": "ready"
+  },
+  "terminal.key": {
+   "cat": "props",
+   "gain": -1,
+   "pitch": [
+    0.94,
+    1.08
+   ],
+   "world": false,
+   "max": 2,
+   "clips": [
+    "props/terminal_key_1.flac",
+    "props/terminal_key_2.flac",
+    "props/terminal_key_3.flac"
+   ],
+   "src": [
+    "bsb/2842"
+   ],
+   "status": "ready"
+  },
+  "terminal.accept": {
+   "cat": "props",
+   "gain": -10,
+   "world": false,
+   "max": 1,
+   "clips": [
+    "props/terminal_accept_1.flac"
+   ],
+   "src": [
+    "bsb/2842",
+    "ui"
+   ],
+   "status": "ready"
+  },
+  "player.hit": {
+   "cat": "body",
+   "gain": 0,
+   "world": false,
+   "pitch": [
+    0.92,
+    1.04
+   ],
+   "max": 2,
+   "clips": [
+    "body/player_hit_1.flac",
+    "body/player_hit_2.flac",
+    "body/player_hit_3.flac"
+   ],
+   "src": [
+    "bsb/2454",
+    "bsb/2460",
+    "bsb/2463",
+    "bsb/2465"
+   ],
+   "status": "ready"
+  },
+  "player.shock": {
+   "cat": "body",
+   "gain": 0,
+   "world": false,
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "max": 1,
+   "clips": [
+    "body/player_shock_1.flac",
+    "body/player_shock_2.flac"
+   ],
+   "src": [
+    "bsb/0952",
+    "loops"
+   ],
+   "status": "ready"
+  },
+  "player.pain": {
+   "cat": "body",
+   "gain": -3,
+   "world": false,
+   "pitch": [
+    0.96,
+    1.03
+   ],
+   "max": 1,
+   "gap": 0.7,
+   "voice": "varga_pain",
+   "status": "ready",
+   "note": "Recorded in the game's own voices with Fish Audio Drama 3 (voices/README.md). The stock clips are the fallback.",
+   "clips": [
+    "body/player_pain_1.flac",
+    "body/player_pain_2.flac",
+    "body/player_pain_3.flac",
+    "body/player_pain_4.flac"
+   ],
+   "src": [
+    "grunts"
+   ]
+  },
+  "player.death": {
+   "cat": "body",
+   "gain": -2,
+   "world": false,
+   "max": 1,
+   "voice": "varga_death",
+   "status": "ready",
+   "note": "Recorded in the game's own voices with Fish Audio Drama 3 (voices/README.md). The stock clips are the fallback.",
+   "clips": [
+    "body/player_death_1.flac"
+   ],
+   "src": [
+    "grunts"
+   ]
+  },
+  "npc.pain.m": {
+   "cat": "body",
+   "gain": -2,
+   "voice": "{v}_pain",
+   "gap": 0.5,
+   "status": "ready",
+   "note": "Recorded in the game's own voices with Fish Audio Drama 3 (voices/README.md). The stock clips are the fallback.",
+   "range": [
+    4,
+    50
+   ],
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "max": 3,
+   "clips": [
+    "body/npc_pain_m_1.flac",
+    "body/npc_pain_m_2.flac",
+    "body/npc_pain_m_3.flac",
+    "body/npc_pain_m_4.flac"
+   ],
+   "src": [
+    "grunts"
+   ]
+  },
+  "npc.death.m": {
+   "cat": "body",
+   "gain": -3,
+   "voice": "{v}_death",
+   "status": "ready",
+   "note": "Recorded in the game's own voices with Fish Audio Drama 3 (voices/README.md). The stock clips are the fallback.",
+   "range": [
+    4,
+    50
+   ],
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "max": 3,
+   "clips": [
+    "body/npc_death_m_1.flac",
+    "body/npc_death_m_2.flac",
+    "body/npc_death_m_3.flac",
+    "body/npc_death_m_4.flac"
+   ],
+   "src": [
+    "grunts"
+   ]
+  },
+  "npc.pain.f": {
+   "cat": "body",
+   "status": "ready",
+   "voice": "{v}_pain",
+   "gap": 0.5,
+   "gain": -2,
+   "note": "Recorded in the game's own voices with Fish Audio Drama 3 (voices/README.md). No stock fallback.",
+   "range": [
+    4,
+    50
+   ],
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "max": 3,
+   "clips": [],
+   "src": []
+  },
+  "npc.death.f": {
+   "cat": "body",
+   "status": "ready",
+   "voice": "{v}_death",
+   "gain": 0,
+   "note": "Recorded in the game's own voices with Fish Audio Drama 3 (voices/README.md). No stock fallback.",
+   "range": [
+    4,
+    50
+   ],
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "max": 3,
+   "clips": [],
+   "src": []
+  },
+  "body.fall": {
+   "cat": "body",
+   "gain": -2,
+   "pitch": [
+    0.93,
+    1.05
+   ],
+   "range": [
+    4,
+    38
+   ],
+   "max": 3,
+   "clips": [
+    "body/body_fall_1.flac",
+    "body/body_fall_2.flac",
+    "body/body_fall_3.flac",
+    "body/body_fall_4.flac"
+   ],
+   "src": [
+    "bsb/2452",
+    "bsb/2453",
+    "bsb/2454",
+    "bsb/2456",
+    "rpg"
+   ],
+   "status": "ready"
+  },
+  "body.weapon": {
+   "cat": "body",
+   "gain": -6,
+   "pitch": [
+    0.93,
+    1.05
+   ],
+   "range": [
+    3,
+    28
+   ],
+   "max": 2,
+   "clips": [
+    "body/body_weapon_1.flac",
+    "body/body_weapon_2.flac"
+   ],
+   "src": [
+    "bsb/1773",
+    "bsb/1985",
+    "woodmetal"
+   ],
+   "status": "ready"
+  },
+  "npc.suspect": {
+   "cat": "stealth",
+   "gain": 1,
+   "voice": "{v}_suspect",
+   "gap": 1.2,
+   "status": "ready",
+   "note": "Recorded in the game's own voices with Fish Audio Drama 3 (voices/README.md). The stock clips are the fallback.",
+   "range": [
+    6,
+    45
+   ],
+   "max": 2,
+   "clips": [
+    "stealth/npc_suspect_1.flac",
+    "stealth/npc_suspect_2.flac"
+   ],
+   "src": [
+    "rpg"
+   ]
+  },
+  "npc.spot": {
+   "cat": "stealth",
+   "gain": 4,
+   "voice": "{v}_spot",
+   "gap": 1.2,
+   "range": [
+    6,
+    45
+   ],
+   "max": 2,
+   "clips": [
+    "stealth/npc_spot_1.flac"
+   ],
+   "src": [
+    "bsb/1985",
+    "sfx100b",
+    "ui"
+   ],
+   "status": "ready"
+  },
+  "npc.search": {
+   "cat": "stealth",
+   "gain": 0,
+   "voice": "{v}_search",
+   "gap": 2,
+   "status": "ready",
+   "note": "Recorded in the game's own voices with Fish Audio Drama 3 (voices/README.md). The stock clips are the fallback.",
+   "range": [
+    6,
+    45
+   ],
+   "max": 2,
+   "clips": [
+    "stealth/npc_search_1.flac"
+   ],
+   "src": [
+    "bsb/1986",
+    "rpg"
+   ]
+  },
+  "npc.calm": {
+   "cat": "stealth",
+   "gain": -1,
+   "voice": "{v}_calm",
+   "gap": 2,
+   "status": "ready",
+   "note": "Recorded in the game's own voices with Fish Audio Drama 3 (voices/README.md). The stock clips are the fallback.",
+   "range": [
+    6,
+    45
+   ],
+   "max": 2,
+   "clips": [
+    "stealth/npc_calm_1.flac"
+   ],
+   "src": [
+    "bsb/1994",
+    "rpg"
+   ]
+  },
+  "cell.use": {
+   "cat": "gear",
+   "gain": 1,
+   "world": false,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "max": 1,
+   "clips": [
+    "gear/cell_use_1.flac"
+   ],
+   "src": [
+    "bsb/1092",
+    "loops",
+    "rpg"
+   ],
+   "status": "ready"
+  },
+  "cell.full": {
+   "cat": "gear",
+   "gain": 2,
+   "world": false,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "max": 1,
+   "clips": [
+    "gear/cell_full_1.flac"
+   ],
+   "src": [
+    "rpg"
+   ],
+   "status": "ready"
+  },
+  "med.use": {
+   "cat": "gear",
+   "gain": 0,
+   "world": false,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "max": 1,
+   "clips": [
+    "gear/med_use_1.flac"
+   ],
+   "src": [
+    "bsb/1984",
+    "rpg",
+    "sfx100b"
+   ],
+   "status": "ready"
+  },
+  "ammo.press": {
+   "cat": "gear",
+   "gain": 9,
+   "world": false,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "max": 1,
+   "clips": [
+    "gear/ammo_press_1.flac"
+   ],
+   "src": [
+    "bsb/1988",
+    "bsb/1990"
+   ],
+   "status": "ready"
+  },
+  "rider.prime": {
+   "cat": "gear",
+   "gain": -4,
+   "world": false,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "max": 1,
+   "clips": [
+    "gear/rider_prime_1.flac"
+   ],
+   "src": [
+    "ui"
+   ],
+   "status": "ready"
+  },
+  "rider.on": {
+   "cat": "gear",
+   "gain": -3,
+   "world": false,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "max": 1,
+   "clips": [
+    "gear/rider_on_1.flac"
+   ],
+   "src": [
+    "bsb/3443",
+    "loops",
+    "scifi"
+   ],
+   "status": "ready"
+  },
+  "rider.off": {
+   "cat": "gear",
+   "gain": -3,
+   "world": false,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "max": 1,
+   "clips": [
+    "gear/rider_off_1.flac"
+   ],
+   "src": [
+    "loops",
+    "scifi"
+   ],
+   "status": "ready"
+  },
+  "rider.empty": {
+   "cat": "gear",
+   "gain": 2,
+   "world": false,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "max": 1,
+   "clips": [
+    "gear/rider_empty_1.flac"
+   ],
+   "src": [
+    "bsb/0952",
+    "bsb/1092",
+    "loops"
+   ],
+   "status": "ready"
+  },
+  "rider.denied": {
+   "cat": "gear",
+   "gain": -5,
+   "gap": 0.2,
+   "world": false,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "max": 1,
+   "clips": [
+    "gear/rider_denied_1.flac"
+   ],
+   "src": [
+    "bsb/1092",
+    "ui"
+   ],
+   "status": "ready"
+  },
+  "pick.metal": {
+   "cat": "gear",
+   "gain": -1,
+   "world": false,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "max": 1,
+   "clips": [
+    "gear/pick_metal_1.flac",
+    "gear/pick_metal_2.flac"
+   ],
+   "src": [
+    "rpg",
+    "sfx100b",
+    "woodmetal"
+   ],
+   "status": "ready"
+  },
+  "pick.weapon": {
+   "cat": "gear",
+   "gain": -4,
+   "world": false,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "max": 1,
+   "clips": [
+    "gear/pick_weapon_1.flac"
+   ],
+   "src": [
+    "bsb/1986",
+    "rpg"
+   ],
+   "status": "ready"
+  },
+  "pick.card": {
+   "cat": "gear",
+   "gain": -1,
+   "world": false,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "max": 1,
+   "clips": [
+    "gear/pick_card_1.flac"
+   ],
+   "src": [
+    "rpg",
+    "ui"
+   ],
+   "status": "ready"
+  },
+  "pick.chit": {
+   "cat": "gear",
+   "gain": 0,
+   "world": false,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "max": 1,
+   "clips": [
+    "gear/pick_chit_1.flac"
+   ],
+   "src": [
+    "rpg"
+   ],
+   "status": "ready"
+  },
+  "note.open": {
+   "cat": "gear",
+   "gain": 2,
+   "world": false,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "max": 1,
+   "clips": [
+    "gear/note_open_1.flac",
+    "gear/note_open_2.flac",
+    "gear/note_open_3.flac"
+   ],
+   "src": [
+    "rpg",
+    "sfx100"
+   ],
+   "status": "ready"
+  },
+  "ui.move": {
+   "cat": "ui",
+   "gain": -1,
+   "max": 2,
+   "world": false,
+   "pitch": [
+    0.99,
+    1.01
+   ],
+   "clips": [
+    "ui/ui_move_1.flac"
+   ],
+   "src": [
+    "ui"
+   ],
+   "status": "ready"
+  },
+  "ui.confirm": {
+   "cat": "ui",
+   "gain": 0,
+   "max": 2,
+   "world": false,
+   "pitch": [
+    0.99,
+    1.01
+   ],
+   "clips": [
+    "ui/ui_confirm_1.flac"
+   ],
+   "src": [
+    "ui"
+   ],
+   "status": "ready"
+  },
+  "ui.back": {
+   "cat": "ui",
+   "gain": 3,
+   "max": 1,
+   "world": false,
+   "pitch": [
+    0.99,
+    1.01
+   ],
+   "clips": [
+    "ui/ui_back_1.flac"
+   ],
+   "src": [
+    "ui"
+   ],
+   "status": "ready"
+  },
+  "ui.error": {
+   "cat": "ui",
+   "gain": 0,
+   "max": 1,
+   "gap": 0.1,
+   "world": false,
+   "pitch": [
+    0.99,
+    1.01
+   ],
+   "clips": [
+    "ui/ui_error_1.flac"
+   ],
+   "src": [
+    "ui"
+   ],
+   "status": "ready"
+  },
+  "ui.pack.open": {
+   "cat": "ui",
+   "gain": 3,
+   "max": 1,
+   "world": false,
+   "pitch": [
+    0.99,
+    1.01
+   ],
+   "clips": [
+    "ui/ui_pack_open_1.flac"
+   ],
+   "src": [
+    "bsb/0270",
+    "rpg"
+   ],
+   "status": "ready"
+  },
+  "ui.pack.close": {
+   "cat": "ui",
+   "gain": 1,
+   "max": 1,
+   "world": false,
+   "pitch": [
+    0.99,
+    1.01
+   ],
+   "clips": [
+    "ui/ui_pack_close_1.flac"
+   ],
+   "src": [
+    "rpg"
+   ],
+   "status": "ready"
+  },
+  "ui.tab": {
+   "cat": "ui",
+   "gain": -2,
+   "max": 1,
+   "world": false,
+   "pitch": [
+    0.99,
+    1.01
+   ],
+   "clips": [
+    "ui/ui_tab_1.flac"
+   ],
+   "src": [
+    "ui"
+   ],
+   "status": "ready"
+  },
+  "ui.skill": {
+   "cat": "ui",
+   "gain": 2,
+   "max": 1,
+   "world": false,
+   "pitch": [
+    0.99,
+    1.01
+   ],
+   "clips": [
+    "ui/ui_skill_1.flac"
+   ],
+   "src": [
+    "rpg",
+    "ui"
+   ],
+   "status": "ready"
+  },
+  "talk.cues": {
+   "cat": "ui",
+   "synth": "dlgOpen",
+   "world": false,
+   "note": "Conversation opens, moves and picks. Made by the game itself, kept as it was.",
+   "clips": [],
+   "src": [
+    "own"
+   ],
+   "status": "ready"
+  },
+  "talk.outcome": {
+   "cat": "ui",
+   "synth": "consequence",
+   "world": false,
+   "note": "The chord when a choice settles something. Made by the game itself, kept as it was.",
+   "clips": [],
+   "src": [
+    "own"
+   ],
+   "status": "ready"
+  },
+  "ending.chord": {
+   "cat": "ui",
+   "synth": "ending",
+   "world": false,
+   "note": "The chord under each ending. Made by the game itself, kept as it was.",
+   "clips": [],
+   "src": [
+    "own"
+   ],
+   "status": "ready"
+  },
+  "desk.alert": {
+   "cat": "ui",
+   "synth": "workOrderTick",
+   "world": false,
+   "note": "Work-order printer tick, ear-line ring and tape click. Made by the game itself, kept as it was.",
+   "clips": [],
+   "src": [
+    "own"
+   ],
+   "status": "ready"
+  },
+  "area.chime": {
+   "cat": "ui",
+   "synth": "areaChime",
+   "world": false,
+   "note": "Entering a new area. Made by the game itself, kept as it was.",
+   "clips": [],
+   "src": [
+    "own"
+   ],
+   "status": "ready"
+  }
+ }
+}

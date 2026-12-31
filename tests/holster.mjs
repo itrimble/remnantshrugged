@@ -1,0 +1,46 @@
+// Putting the weapon away: every way in, empty hands on screen, and nothing drawn again behind the player's back.
+// Usage: node tests/holster.mjs http://127.0.0.1:8472/ [folder for pictures]
+import { chromium } from 'playwright';
+const [url, shots] = process.argv.slice(2);
+const b = await chromium.launch({ channel: 'chrome', args: ['--use-angle=metal', '--mute-audio'] });
+const p = await b.newPage({ viewport: { width: 1280, height: 720 } });
+const errs = []; p.on('pageerror', (e) => errs.push(e.message));
+await p.route('**/src/main.js', async (r) => { const q = await r.fetch(); await r.fulfill({ response: q, body: (await q.text()) + '\nwindow.__t={engine,ai,state,dialogue,ui,items,teleport,wake};' }); });
+await p.addInitScript(() => { navigator.getGamepads = () => []; });
+await p.goto(url + '?autostart=1'); await p.waitForFunction(() => window.__t && window.__rs?.state()?.position, null, { timeout: 60000 });
+await p.mouse.click(480, 200); await p.waitForTimeout(400); await p.evaluate(() => { if (__t.ui.modal) __t.dialogue._close(false); });
+let bad = 0; const ok = (name, got, want) => { const y = got === want; if (!y) bad++; console.log((y ? 'ok   ' : 'FAIL ') + name + (y ? '' : ': ' + got + ', wanted ' + want)); };
+const EMPTY = 'EMPTY HANDS';
+const line = () => p.evaluate(() => __t.items.toolLine(__t.state).split(' · ')[0]);
+const seen = () => p.evaluate(() => Object.entries(__t.items.vms).filter(([, v]) => v.visible).map(([k]) => k).join());
+const key = async (c) => { await p.evaluate((k) => { __t.engine.onKey(k, true, false); __t.engine.onKey(k, false, false); }, c); await p.waitForTimeout(600); return line(); };
+const pad = async (n) => { await p.evaluate((k) => __t.engine.onPadEdge(k), n); await p.waitForTimeout(600); return line(); };
+await p.evaluate(() => {
+  __t.engine.invulnerable = true; for (const n of __t.ai.npcs) n.gone = true; __t.teleport('causeway', false);
+  __t.state.inventory.length = 0; __t.items.equipped = -1; __t.items.stowed = false;
+  __t.items.addPickup({ item: 'pry_bar' }, __t.state, __t.ui); __t.items.addPickup({ item: 'rivet_pistol' }, __t.state, __t.ui);
+});
+await p.waitForTimeout(700);
+const BAR = await line(); ok('the first thing he finds goes in his hand', BAR !== EMPTY, true);
+const hints = () => p.evaluate(() => document.querySelector('.hud-prompts').textContent.replace(/\s+/g, ' '));
+ok('the hints say how to put it away', /put away/.test(await hints()) && /fire/.test(await hints()), true);
+ok('H puts it away', await key('KeyH'), EMPTY); ok('the hints stop offering fire', /take out/.test(await hints()) && !/fire|aim/.test(await hints()), true); ok('nothing is left on screen', await seen(), '');
+if (shots) await p.screenshot({ path: shots + '/hands-empty.png' });
+ok('H brings the same thing back', await key('KeyH'), BAR);
+const GUN = await key('Digit2'); ok('2 takes out the pistol', GUN !== BAR && GUN !== EMPTY, true);
+if (shots) await p.screenshot({ path: shots + '/hands-pistol.png' });
+ok('2 again puts it away', await key('Digit2'), EMPTY); ok('2 once more takes it out', await key('Digit2'), GUN);
+ok('controller right past the last one: empty hands', await pad('right'), EMPTY); ok('right again: the first', await pad('right'), BAR);
+ok('controller left past the first one: empty hands', await pad('left'), EMPTY); ok('left again: the last', await pad('left'), GUN);
+const mag = () => p.evaluate(() => __t.state.inventory.find((e) => e.id === 'rivet_pistol').ammo.mag);
+const n = await mag(); await key('KeyH'); await p.evaluate(() => { __rs.setInput({ fire: true }); }); await p.waitForTimeout(400); await p.evaluate(() => __rs.setInput(null));
+ok('empty hands cannot fire', await mag(), n);
+await p.evaluate(() => __t.items.addPickup({ item: 'survey_rifle' }, __t.state, __t.ui)); await p.waitForTimeout(400);
+ok('picking a gun up does not undo putting one away', await line(), EMPTY);
+await p.evaluate(() => { const o = __t.ui.opts; o.onEquip(1); }); await p.waitForTimeout(400); ok('the bag: Hold it', await line(), GUN);
+await p.evaluate(() => __t.ui.opts.onEquip(1)); await p.waitForTimeout(400); ok('the bag: Put it away', await line(), EMPTY);
+await p.evaluate(() => __t.ui.opts.onNewGame()); await p.waitForTimeout(900);
+await p.evaluate(() => { if (__t.ui.modal) __t.dialogue._close(false); __t.items.addPickup({ item: 'rivet_pistol' }, __t.state, __t.ui); }); await p.waitForTimeout(500);
+ok('a new game starts afresh: the first thing found goes in his hand', await line(), GUN);
+ok('no script errors', errs.join('; '), '');
+console.log(bad ? bad + ' failed' : 'all passed'); await b.close(); process.exit(bad ? 1 : 0);

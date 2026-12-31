@@ -1,0 +1,16 @@
+0,0|sidearms|service pistol / walnut|skill|rank 0-4|live pips
+0,1|longArms|scope and rifle / wood|skill|rank 0-4|live pips
+0,2|heavyTools|flare and crowbar / rust|skill|rank 0-4|live pips
+0,3|locks|pinned brass lock|skill|rank 0-4|live pips
+1,0|wiring|arcing leads / blue|skill|rank 0-4|live pips
+1,1|systems|CRT / turquoise|skill|rank 0-4|live pips
+1,2|swimming|flooded trench / cyan|skill|rank 0-4|live pips
+1,3|fieldwork|medkit and track / red|skill|rank 0-4|live pips
+2,0|surefoot|splashing boot / amber|implant|wake and prime|live port
+2,1|hush|listening / indigo|implant|wake and prime|live port
+2,2|tidelung|diver / cyan|implant|wake and prime|live port
+2,3|secondLook|silver eye / pearl|implant|wake and prime|live port
+3,0|ballast|iron weight / orange|implant|wake and prime|live port
+3,1|mend|glass ampoule / green|implant|wake and prime|live port
+3,2|steady|scope / mist blue|implant|wake and prime|live port
+3,3|bulwark|steel armour / gold|implant|wake and prime|live port
